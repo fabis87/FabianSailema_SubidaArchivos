@@ -1,0 +1,7 @@
+Este es un archivo de texto de ejemplo.
+Contiene varias líneas de información.
+Cada línea representa un registro diferente.
+Los datos pueden incluir números, texto y caracteres especiales.
+Fecha: 2024-01-15
+Autor: Sistema de Archivos
+Versión: 1.0

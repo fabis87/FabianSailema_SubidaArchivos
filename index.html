@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carga y Lectura de Archivos - PHP</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+        input[type="file"] {
+            width: 100%;
+            padding: 10px;
+            border: 2px dashed #ddd;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .info {
+            background-color: #e7f3ff;
+            border: 1px solid #b3d9ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .file-links {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+        }
+        .file-links a {
+            color: #007bff;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+        .file-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📁 Carga y Lectura de Archivos</h1>
+        
+        <div class="info">
+            <strong>Instrucciones:</strong>
+            <ul>
+                <li>Selecciona un archivo CSV o TXT para subir</li>
+                <li>El archivo se procesará y mostrará su contenido</li>
+                <li>Formatos permitidos: .csv, .txt</li>
+                <li>Tamaño máximo: 5MB</li>
+            </ul>
+        </div>
+
+        <form action="procesar_archivo.php" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="archivo">Seleccionar archivo:</label>
+                <input type="file" id="archivo" name="archivo" accept=".csv,.txt" required>
+            </div>
+            
+            <button type="submit">📤 Subir y Leer Archivo</button>
+        </form>
+
+        <div class="file-links">
+            <strong>Archivos de ejemplo disponibles:</strong><br>
+            <a href="ejemplo_datos.csv" download>📊 Descargar ejemplo CSV</a>
+            <a href="ejemplo_datos.txt" download>📄 Descargar ejemplo TXT</a>
+        </div>
+    </div>
+</body>
+</html>
